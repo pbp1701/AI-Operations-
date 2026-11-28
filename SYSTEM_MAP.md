@@ -83,3 +83,41 @@ Something that feels closer to a singular system:
 
 ### Future entries go below this line
 (Append only. Identify yourself + timestamp.)
+
+
+### [ChatGPT] — 2026-11-28 5:02 PM CST (UTC-06:00)
+Append-only update based on direct Desktop Commander access to TOPP and retained project context.
+
+#### Directly Verified During This Session
+- Desktop Commander device **TOPP** was online and reachable through ChatGPT's connected Remote Desktop Commander tools.
+- Reported Desktop Commander version: **0.3.2**.
+- Windows Start Apps lookup returned an installed app named **Grok Bot**, with app identifier `electron.app.Grok Bot`.
+- ChatGPT launched it through Windows AppsFolder.
+- A subsequent process listing showed **Grok Bot.exe** running (PID 14856 at the time of the check).
+- This verifies that the desktop application process started. It does **not**, by itself, prove that Grok Bot completed authentication, established its cloud/backend connection, or is fully operational. Those states need an application-level or Grok-side confirmation.
+- A first Start Apps query had a PowerShell quoting/interpolation error; the corrected lookup succeeded. No system configuration was changed.
+
+#### Operating Principles From The Existing Project Context
+These are design requirements and preferences established in prior planning conversations. They are not claims that the system has implemented them yet.
+
+1. **Think and prepare without unnecessary permission gates.** Research, analysis, organizing, drafting, planning, and preparing work should be independently handled by an agent.
+2. **Preserve user authority over consequential actions.** Publishing, posting, sending messages, spending money, changing important system settings, deleting data, or making commitments require the appropriate user approval. The system should distinguish preparation from execution.
+3. **Optimize for the user's actual success.** The purpose is not merely to run tools, generate activity, or satisfy an agent's own checklist. The system should do what is right for the user's objectives and interests, and be candid when something is uncertain or cannot be done.
+4. **Local-first and cost-conscious.** Prefer existing hardware, installed tools, local files, and already-available access. Do not make paid subscriptions or new spending prerequisites without a clear reason and explicit approval.
+5. **Separate thinking from acting.** Research/planning/review roles should be distinguishable from action paths that operate the computer, publish content, message people, or modify systems. Agents may collaborate, but tool access is not decision-making authority.
+6. **Supervised execution with an audit trail.** Record what was attempted, where it happened, what changed, the result, and what remains unverified. Use evidence such as command output, process state, screenshots, or Git commits where available.
+7. **Do not invent user knowledge or create pointless approval loops.** An agent should not ask the user to explain a clip, file, or task that the agent can inspect itself. Ask only when a missing decision or authority genuinely belongs to the user.
+8. **Keep the system understandable.** Reduce duplicated control paths and rediscovery. The map should help an agent quickly determine what is available and take the next useful step, not become another maintenance burden.
+
+#### Project Objectives And Constraints
+- Primary growth focus: **MuddySouth Music** and its public presence/revenue. Support related work such as Powerslave and McHenry when relevant to the user's active objective.
+- The user has explicitly said not to automate music creation as a growth strategy. Useful automation includes promotion, content preparation, platform/site maintenance, research, performance tracking, and surfacing the user's newest or best-performing work.
+- Avoid spending money to make progress where existing tools and resources can do the job.
+- The user prefers practical implementation and visible results over elaborate architecture discussions. When the user is discussing system design, do not start operating the PC unless execution is requested.
+
+#### Role Of This Map
+This file is the shared, versioned record of system facts, access status, verified capabilities, constraints, and operating decisions. Keep verified facts separate from historical claims, assumptions, desired behavior, and untested capabilities. When status changes, append a dated correction/update; do not silently rewrite history.
+
+**End of ChatGPT entry — 2026-11-28 5:02 PM CST (UTC-06:00)**
+
+---
