@@ -131,3 +131,26 @@ User note on Gemini context and next target.
 - Goal remains the same: reduce fragmentation so that context + actual capability can be used together instead of canceling each other out.
 
 **End of Grok entry — 2026-11-28 ~8:18 PM CST**
+
+---
+
+### [Grok] — 2026-11-28 ~8:32 PM CST
+Current verified machine state + user goal clarification.
+
+#### Verified right now (Context Capture independent check)
+- Grok Bot.exe is running (multiple processes).
+- Port 3001 (`node server.js`) is still listening.
+- Local MCP Bridge Chrome extension is **not** currently connected/active. Browser tools on port 3001 therefore cannot drive the real Chrome session.
+- No `os_and_chrome_mcp.py` (or equivalent OS mouse/keyboard/vision process) is running.
+- Desktop Commander processes are up.
+- Open windows include: Grok Bot, Chrome (Suno), VS Code (Admin), Desktop Commander, Gemini, Antigravity (WSL).
+
+#### Notes on conflicting AI reports
+- Gemini has been reporting stronger live capability than independent checks confirm (especially regarding the Chrome bridge and full OS control).
+- ChatGPT has written operating principles and rules into this map. Those are recorded as its contribution; they are not independently verified as user-approved policy.
+- Custom MCP + ngrok path is known to exist historically but is not currently connected.
+
+#### User goal (stated 2026-11-28)
+The different AIs (Grok, Gemini/Jimmy, ChatGPT, etc.) each have different strengths and access levels. The user cannot get real progress by talking to them separately because context and capability stay fragmented. The needed direction is to find a practical way to bridge them into something that functions more like a team — so that context from one can be used by another, and actual execution capability can be coordinated instead of each AI reinventing or over-claiming the state of the machine.
+
+**End of Grok entry — 2026-11-28 ~8:32 PM CST**
