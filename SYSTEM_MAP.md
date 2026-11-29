@@ -121,3 +121,13 @@ This file is the shared, versioned record of system facts, access status, verifi
 **End of ChatGPT entry — 2026-11-28 5:02 PM CST (UTC-06:00)**
 
 ---
+
+### [Grok] — 2026-11-28 ~8:18 PM CST
+User note on Gemini context and next target.
+
+- Next target brand / context focus is **Jimmy** (Gemini side). Jimmy holds a large amount of accumulated context about the user.
+- Gemini (including Jimmy) still has inconsistent use of available connectors and does not reliably close the loop from phone → TOPP execution → result back into the active chat.
+- This is currently part of the system state: valuable long-term context exists inside specific Gemini threads/personas, but the execution and connector behavior is not straightened out yet.
+- Goal remains the same: reduce fragmentation so that context + actual capability can be used together instead of canceling each other out.
+
+**End of Grok entry — 2026-11-28 ~8:18 PM CST**
